@@ -18,7 +18,7 @@ The following versions of **Karis Optimization and App Installer** are currently
 
 If you discover a security vulnerability in this project, please report it by emailing:
 
-📧 **fanumtax.westsidebeamrp@gmail.com**
+📧 **masonm.karis@gmail.com**
 
 Please include as much detail as possible, such as:
 - A description of the vulnerability
