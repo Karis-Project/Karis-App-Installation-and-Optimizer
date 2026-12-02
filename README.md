@@ -1,6 +1,6 @@
 <div align="center">
 
-# FTT Optimization and App Installer
+# Karis Optimization and App Installer
 
 *A lightweight desktop utility that installs your apps and optimizes Windows with a single click.*
 
@@ -24,7 +24,7 @@
 
 ## Overview
 
-FTT Optimization and App Installer replaces the repetitive process of manually installing apps and debloating Windows after a fresh install. Instead of running the same `winget` commands and registry edits every time, you check the boxes you want and generate a portable script that does it all in one run.
+Karis Optimization and App Installer replaces the repetitive process of manually installing apps and debloating Windows after a fresh install. Instead of running the same `winget` commands and registry edits every time, you check the boxes you want and generate a portable script that does it all in one run.
 
 ## Features
 
@@ -47,7 +47,7 @@ FTT Optimization and App Installer replaces the repetitive process of manually i
 
 ## Usage
 
-1. Download `FTT-Installer.ps1` from this repository.
+1. Download `Karis-Installer.ps1` from this repository.
 2. Right-click the file and select **Run with PowerShell** (or run it from an elevated PowerShell prompt).
 3. Check the applications and optimizations you want.
 4. Click **Generate Install Script**.
@@ -55,7 +55,7 @@ FTT Optimization and App Installer replaces the repetitive process of manually i
 
 > **Tip:** If PowerShell blocks the script due to execution policy, run:
 > ```powershell
-> powershell -ExecutionPolicy Bypass -File .\FTT-Installer.ps1
+> powershell -ExecutionPolicy Bypass -File .\Karis-Installer.ps1
 > ```
 
 ## Version Support
