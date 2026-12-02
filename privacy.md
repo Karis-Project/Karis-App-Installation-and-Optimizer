@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**FTT Optimization and App Installer** does not collect, store, transmit, or share any user data whatsoever.
+**Karis Optimization and App Installer** does not collect, store, transmit, or share any user data whatsoever.
 
 ## Data Collection
 
