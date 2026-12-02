@@ -3,7 +3,7 @@
 
 ## Supported Versions
 
-The following versions of **FTT Optimization and App Installer** are currently receiving security updates:
+The following versions of **Karis Optimization and App Installer** are currently receiving security updates:
 
 | Version | Supported          |
 | ------- | ------------------ |
